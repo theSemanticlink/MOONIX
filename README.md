@@ -1,15 +1,12 @@
 # MOONIX
-> **Note:** This repository is a showcase mirror of **Team Lunar Odyssey's** project for the NASA Space Apps Challenge 2026. Original development and code commits were led by teammates in the original repository: https://github.com/MoriamChowdhury/LunnerCommand
-> (My contribution to the team focused on internal data research, documentation, and supporting tasks alongside the team.)
+
+> **Project Origin & Mirror Notice:** This is a standalone showcase copy of **Team Lunar Odyssey's** project for the NASA Space Apps Challenge 2026. The original team repository (with commit history) is maintained at [MoriamChowdhury/LunnerCommand](https://github.com/MoriamChowdhury/LunnerCommand). Code implementation and Git commits were led by teammates, while my contribution focused on internal team work and data research.
 
 **Beyond Earth. Into the Unknown.**
 
 MOONIX is an interactive lunar mission planner and simulation game. It helps students, teachers and planners compare landing sites near the Moon's south pole, see how the Sun and Earth move relative to the horizon through the year, and learn how sunlight and Earth contact decide whether a lander survives.
 
 Built by **Team Lunar Odyssey** for the **NASA Space Apps Challenge 2026**, challenge: **Lunar Landing Site Navigator**.
-
-
-
 
 ---
 
@@ -123,7 +120,7 @@ python tools/build_site_data.py
 python tools/build_window_data.py
 ```
 
-`build_site_data.py` needs the two LOLA GeoTIFF files from the NASA page above. List the Python packages you used in `tools/requirements.txt`.
+`build_site_data.py` needs the two LOLA GeoTIFF files from the NASA page above. Python dependencies are listed in `tools/requirements.txt`.
 
 ---
 
@@ -162,13 +159,13 @@ We used AI tools while building this project, and we checked and edited everythi
 
 .Khadija Akter - Frontend Developer
 
-. Sabiha Ferdousi Saba  - Data Scientist 
+.Sabiha Ferdousi Saba - Data Scientist 
 
 .Jannatul Mowa Somaya - Video Editor & Presentation Lead
 
 . Noshin Nawar - UI/UX Designer
 
-. Nahida sultana - Script Writer & Narrative Lead
+. Nahida Sultana - Script Writer & Narrative Lead
 
 ## License
 
