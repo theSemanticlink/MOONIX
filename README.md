@@ -92,8 +92,8 @@ This is a simple model made by our team. It is not an official NASA product.
 **Requirements:** Node.js 18 or newer.
 
 ```bash
-git clone <https://github.com/theSemanticlink/MOONIX>
-cd <LunnerCommand-main>
+git clone https://github.com/theSemanticlink/MOONIX.git
+cd LunnerCommand-main
 npm install
 npm run dev
 ```
