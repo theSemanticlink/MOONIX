@@ -2,7 +2,7 @@
 
 > **Project Origin & Mirror Notice:** This is a standalone showcase copy of **Team Lunar Odyssey's** project for the NASA Space Apps Challenge 2026. The original team repository (with commit history) is maintained at [MoriamChowdhury/LunnerCommand](https://github.com/MoriamChowdhury/LunnerCommand). Code implementation and Git commits were led by teammates, while my contribution focused on internal team work and data research.
 
-##**Beyond Earth. Into the Unknown.**
+## **Beyond Earth. Into the Unknown.**
 
 MOONIX is an interactive lunar mission planner and simulation game. It helps students, teachers and planners compare landing sites near the Moon's south pole, see how the Sun and Earth move relative to the horizon through the year, and learn how sunlight and Earth contact decide whether a lander survives.
 
