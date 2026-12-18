@@ -1,6 +1,6 @@
 # MOONIX
 
-> **Project Origin & Mirror Notice:** This is a standalone showcase copy of **Team Lunar Odyssey's** project for the NASA Space Apps Challenge 2026. The original team repository (with commit history) is maintained at [MoriamChowdhury/LunnerCommand](https://github.com/MoriamChowdhury/LunnerCommand). Code implementation and Git commits were led by teammates, while my contribution focused on internal team work and data research.
+> **Project Origin & Mirror Notice:** This is a standalone showcase copy of **Team Lunar Odyssey's** project for the NASA Space Apps Challenge 2026. The original team repository (with commit history) is maintained at [MoriamChowdhury/LunnerCommand](https://github.com/MoriamChowdhury/LunnerCommand). My contribution to the team focused on internal data research, documentation, and supporting tasks alongside the team.
 
 ## **Beyond Earth. Into the Unknown.**
 
